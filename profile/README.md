@@ -19,3 +19,19 @@ Download the [latest Vox release for macOS](https://github.com/vox-suite/vox-des
 | [Android](https://github.com/vox-suite/vox-android) | The Android client, built with Kotlin and Jetpack Compose. |
 | [Web](https://github.com/vox-suite/vox-web) | The Vox website. |
 | [Shared](https://github.com/vox-suite/vox-shared) | Common data definitions and design tokens. |
+
+## App screenshots
+
+Vox Desktop 0.1.21 with sample data.
+
+### Meetings
+
+![Vox Meetings showing a product planning recap, transcript references, and meeting details](https://raw.githubusercontent.com/vox-suite/vox-desktop/d958c2ad025899844896bbb5bedb78fdcf7a6485/docs/screenshots/meetings.webp)
+
+### Timeline
+
+![Vox Timeline showing a day of meetings, listening, gaming, and other activity](https://raw.githubusercontent.com/vox-suite/vox-desktop/d958c2ad025899844896bbb5bedb78fdcf7a6485/docs/screenshots/timeline.webp)
+
+### Connections
+
+![Vox Connections showing the connector graph and a synced PlayStation account](https://raw.githubusercontent.com/vox-suite/vox-desktop/d958c2ad025899844896bbb5bedb78fdcf7a6485/docs/screenshots/connections.webp)
