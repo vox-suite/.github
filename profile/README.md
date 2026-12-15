@@ -4,7 +4,11 @@
 
 Vox is a voice-first personal assistant. Talk to it from your desktop or over a phone call, record meetings and review their transcripts and recaps, and bring activity from connected apps into a personal Timeline.
 
-[Visit Vox](https://callvox.si) · [Download Vox for macOS](https://github.com/vox-suite/vox-desktop/releases/latest)
+## Get started
+
+Download the [latest Vox release for macOS](https://github.com/vox-suite/vox-desktop/releases/latest), move **Vox** to **Applications**, and sign in. Open **Meetings** to capture or review a meeting, or open **Connections** to link an account and bring its activity into **Timeline**. Visit [the Vox website](https://callvox.si) for a product overview.
+
+## Repositories
 
 | Repository | What it contains |
 | --- | --- |
@@ -14,3 +18,4 @@ Vox is a voice-first personal assistant. Talk to it from your desktop or over a 
 | [Bridge](https://github.com/vox-suite/vox-bridge) | The gateway for live audio and phone calls. |
 | [Android](https://github.com/vox-suite/vox-android) | The Android client, built with Kotlin and Jetpack Compose. |
 | [Web](https://github.com/vox-suite/vox-web) | The Vox website. |
+| [Shared](https://github.com/vox-suite/vox-shared) | Common data definitions and design tokens. |
