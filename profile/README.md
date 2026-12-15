@@ -1,3 +1,5 @@
+<img src="./vox-orb.png" alt="Vox orb" width="80" height="80">
+
 # Vox
 
 Vox is a voice-first personal assistant. Talk to it from your desktop or over a phone call, record meetings and review their transcripts and recaps, and bring activity from connected apps into a personal Timeline.
